@@ -15,7 +15,7 @@ A retro-style 2.5D maze exploration game developed in MIPS Assembly. Players nav
 The game consists of a maze where the objective is to escape and gain freedom.
 
 * **Navigation**: Players navigate through a 2D map environment projected into 2.5D .
-* **Doors**: Yellow-colored doors block progress [cite: 54]. Approaching them triggers a question .
+* **Doors**: Yellow-colored doors block progress. Approaching them triggers a question .
 * **Mechanics**: Providing the correct answer opens the door; an incorrect answer results in a "Game Over" screen 
 * **Victory**: The player wins by reaching the victory location, represented by the value '7' in the map array .
 
